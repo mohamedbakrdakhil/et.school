@@ -1,0 +1,10 @@
+{
+  "name": "rxjs",
+  "version": "0.0.0",
+  "private": true,
+  "dependencies": {
+    "jsx-view": "^0.2.1",
+    "rxjs": "^7.5.5",
+    "tslib": "^2"
+  }
+}

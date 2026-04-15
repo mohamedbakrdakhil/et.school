@@ -1,0 +1,8 @@
+{
+  "compilerOptions": {
+    "moduleResolution": "node",
+    "jsxImportSource": "jsx-view",
+    "jsx": "react-jsxdev"
+  },
+  "include": ["*.ts", "*.tsx"]
+}
